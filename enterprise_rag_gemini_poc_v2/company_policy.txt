@@ -1,0 +1,24 @@
+Company Policy Snapshot (v1.3)
+Last updated: 2025-12-10
+
+1) Work Hours
+- Core collaboration hours: 10:00 AM to 3:00 PM (local time).
+- Employees may start between 7:00 AM and 10:00 AM with manager approval.
+
+2) PTO / Leave
+- Standard PTO accrual: 1.5 days per month.
+- Sick leave: 8 days per year.
+- Carryover limit: 10 days into the next year.
+
+3) Data Access
+- Production data access requires: ticket + manager approval + security review.
+- Access duration: 30 days maximum per request.
+- All exports must be logged in the "Data Export Log" sheet.
+
+4) Incident Response
+- P1: customer impact + data correctness issue (response within 30 minutes).
+- P2: partial impact or degraded performance (response within 2 hours).
+- Escalation channel: #data-incidents
+
+Note:
+- Personal data must be masked in non-production environments.

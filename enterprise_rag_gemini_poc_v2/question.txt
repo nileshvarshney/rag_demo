@@ -1,0 +1,9 @@
+“What are the core collaboration hours?”
+
+“Which endpoint failed in ticket INC-2048 and why?”
+
+“What is the December 2025 guest Wi-Fi password?”
+
+“What is the default top_k in DataPulse 2.7.0?”
+
+“What chunk size and overlap are used in Project Alpha?”

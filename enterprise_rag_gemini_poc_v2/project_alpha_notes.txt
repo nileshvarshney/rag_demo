@@ -1,0 +1,25 @@
+Project Alpha - Implementation Notes
+Owner: Laxman Srigiri
+Team: Data Platform
+
+Goal:
+- Create a unified ingestion framework for PDFs and TXT docs used by internal teams.
+
+Key Decisions:
+- Chunk size: 900 tokens
+- Overlap: 150 tokens
+- Embedding model: gemini-embedding-001
+- LLM: Gemini 2.5 Flash (POC)
+
+Known Issues:
+- Metadata type errors occur when nested JSON is passed directly.
+- Fix: convert metadata values to simple types (str/int/float/bool) before storing.
+
+Endpoints:
+- POST /ingest/text
+- POST /ingest/pdf
+- POST /query
+
+Success Criteria:
+- Query should return top 4 chunks with citations.
+- Don’t return full source documents in the UI response.

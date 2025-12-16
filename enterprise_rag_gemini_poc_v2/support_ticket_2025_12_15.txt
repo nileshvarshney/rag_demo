@@ -1,0 +1,19 @@
+Support Ticket: INC-2048
+Created: 2025-12-15 09:12 AM PST
+Reporter: Neha Varma
+Service: RAG API
+
+Summary:
+- /ingest/text returned 500 error for file README.md
+
+Log Snippet:
+TypeError: argument 'metadatas': failed to extract enum MetadataValue
+
+Resolution:
+- Normalize metadata values to primitive types only.
+- Example: metadata["source"] = str(source)
+- Avoid dict/list in metadata fields.
+
+Follow-up:
+- Add validation to reject metadata with dict/list values.
+- Add unit test: test_metadata_normalization()

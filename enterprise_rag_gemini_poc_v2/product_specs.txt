@@ -1,0 +1,19 @@
+Product: DataPulse
+Release: 2.7.0
+Release Date: 2025-11-28
+
+Highlights:
+- Added automatic schema drift detection
+- Improved chunk retrieval scoring
+- Default top_k changed from 3 to 4
+
+Config Defaults:
+- chunking.method = "recursive"
+- chunking.max_chars = 3800
+- retrieval.top_k = 4
+- retrieval.score_threshold = 0.25
+
+Known Limitation:
+- If documents contain long code blocks, chunk boundaries may split functions.
+Suggestion:
+- Use "code-aware" chunking for repos and markdown docs.
